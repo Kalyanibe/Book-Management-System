@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Update Book</title>
+
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body{
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #4facfe, #00f2fe);
+    }
+
+    .container{
+        width: 400px;
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+
+    h2{
+        text-align: center;
+        margin-bottom: 20px;
+        color: #333;
+    }
+
+    label{
+        font-weight: bold;
+    }
+
+    input{
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    .buttons{
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .update-btn{
+        background-color: green;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    .back-btn{
+        background-color: gray;
+        color: white;
+        text-decoration: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+    }
+
+    .update-btn:hover{
+        background-color: darkgreen;
+    }
+
+    .back-btn:hover{
+        background-color: black;
+    }
+</style>
+
+</head>
+<body>
+
+<div class="container">
+    <h2>Update Book</h2>
+
+    <form action="update" method="post">
+
+        <label>Book ID</label>
+        <input type="number" name="bookId" required>
+
+        <label>Book Name</label>
+        <input type="text" name="bookName" required>
+
+        <label>Book Price</label>
+        <input type="text" name="bookPrice" required>
+
+        <div class="buttons">
+            <button type="submit" class="update-btn">
+                Update
+            </button>
+
+            <a href="home.html" class="back-btn">
+                Back
+            </a>
+        </div>
+
+    </form>
+</div>
+
+</body>
+</html>
